@@ -1,0 +1,25 @@
+# 编译生成文件
+Objects/
+Listings/
+Debug/
+Release/
+build/
+
+# 编译中间文件
+*.o
+*.obj
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.crf
+
+# Keil 用户配置
+*.uvguix.*
+*.uvoptx
+
+# 日志和临时文件
+*.log
+*.bak

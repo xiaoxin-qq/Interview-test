@@ -1,0 +1,10 @@
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\lv_disp.c
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\lv_disp.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/lv_hal.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/lv_hal_disp.h
+work1\lv_disp.o: D:\Keil_v5\ARM\ARMCC\bin\..\include\stdint.h
+work1\lv_disp.o: D:\Keil_v5\ARM\ARMCC\bin\..\include\stdbool.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/lv_hal.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/../draw/lv_draw.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/../draw/../lv_conf_internal.h
+work1\lv_disp.o: ..\Core\LVGL\v8\src\core\../hal/../draw/../lv_conf_kconfig.h

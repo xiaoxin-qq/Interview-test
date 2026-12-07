@@ -1,0 +1,15 @@
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+work1\timers.o: D:\Keil_v5\ARM\ARMCC\bin\..\include\stdlib.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+work1\timers.o: D:\Keil_v5\ARM\ARMCC\bin\..\include\stddef.h
+work1\timers.o: D:\Keil_v5\ARM\ARMCC\bin\..\include\stdint.h
+work1\timers.o: ../Core/Inc/FreeRTOSConfig.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+work1\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
